@@ -1,0 +1,10 @@
+[project]
+name = 'linecount-cli'
+version = '0.1.0'
+description = 'Count code, comment, and blank lines by file extension.'
+requires-python = '>=3.10'
+authors = [{ name = 'Logan B.' }]
+dependencies = []
+
+[project.scripts]
+linecount = 'linecount.cli:main'
